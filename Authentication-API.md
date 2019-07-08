@@ -51,7 +51,7 @@ Failure (Status Code - `401`)
 }
 ```
 ### Profile
-GET URL - `profile/user/<username>`  
+GET URL - `/user/<username>`  
 Requried Headers - `Authorization:  Bearer <user token>`  
 Success (Status Code - `200`)
 ```
