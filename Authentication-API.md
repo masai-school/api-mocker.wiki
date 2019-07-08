@@ -57,8 +57,7 @@ Success (Status Code - `200`)
 ```
 {
   "name": "MASAI School",
-  "email": "hello@masai.com"
-  "password": "secret",
+  "email": "hello@masai.com",
   "username": "masai-school",
   "mobile": "9876543210",
   "description": "A Transformation in education!" 
