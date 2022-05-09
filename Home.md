@@ -14,6 +14,4 @@ cd api-mocker
 python server.py
 ```  
 
-### Deployed link
-- https://masai-api-mocker.herokuapp.com/
 
