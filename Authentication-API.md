@@ -4,7 +4,7 @@ PARAMS
 ```
 {
   "name": "MASAI School",
-  "email": "hello@masai.com"
+  "email": "hello@masai.com",
   "password": "secret",
   "username": "masai-school",
   "mobile": "9876543210",
